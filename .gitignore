@@ -1,0 +1,8 @@
+# Advent of Code asks people not to share puzzle inputs
+**/input*.txt
+.gradle/
+build/
+.idea/
+*.iml
+out/
+.kotlin/
